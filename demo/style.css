@@ -606,6 +606,9 @@ label:has(input:checked) {
 .mobile {
   display: none;
 }
+.replay-note {
+  margin-top: 0.7rem;
+}
 .loglist {
   list-style: none;
   padding: 0;

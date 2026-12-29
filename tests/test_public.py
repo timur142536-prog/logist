@@ -33,6 +33,9 @@ def test_public_build(tmp_path):
     assets = list((dist / "assets").iterdir())
     assert len(assets) == 4
     css = next(path.read_text() for path in assets if path.suffix == ".css")
+    js = next(path.read_text() for path in assets if path.suffix == ".js")
+    # The hosted demo uses style-src 'self', including for dynamic panels.
+    assert not re.search(r"\sstyle\s*=", page + js, re.IGNORECASE)
     for path in assets:
         assert re.fullmatch(r"[a-f0-9]{16}\.(?:js|css|woff2)", path.name)
         assert path.name in (css if path.suffix == ".woff2" else page)

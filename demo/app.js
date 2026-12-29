@@ -589,7 +589,7 @@
         .join("") +
       '</ol><div class="buttonrow"><button id="repeat" class="outline">' +
       ico("reset") +
-      'Получить письмо повторно</button></div><p class="note" style="margin-top:.7rem">Проверка защиты от дублей · ' +
+      'Получить письмо повторно</button></div><p class="note replay-note">Проверка защиты от дублей · ' +
       esc(r.event_id) +
       "</p>"
     );
