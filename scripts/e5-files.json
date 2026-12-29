@@ -1,0 +1,25 @@
+{
+  "revision": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+  "files": [
+    {
+      "rfilename": "onnx/model_quantized.onnx",
+      "blobId": "313b94a513ded056e6b6f13f156cbbe1b1205391",
+      "size": 118308185,
+      "lfs": {
+        "sha256": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193",
+        "size": 118308185,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "c9b2fea3119ca8886380e5f47bffc5ea7a6e0ffa",
+      "size": 17082730,
+      "lfs": {
+        "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+        "size": 17082730,
+        "pointerSize": 133
+      }
+    }
+  ]
+}

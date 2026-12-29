@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru" data-runtime="offline">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Логист · Сверка заявок на перевозку">
+<meta property="og:description" content="В письме 1 200 кг, в накладной 1 500 кг. Выберите верный вес, проверьте журнал и передайте заявку в учебную CRM.">
+<meta property="og:url" content="https://logist.petunin.pro/">
+<meta property="og:image" content="https://logist.petunin.pro/preview.jpg">
+<meta property="og:image:alt" content="Сверка веса груза в заявке из Москвы в Казань">
+<meta property="og:image:width" content="1586">
+<meta property="og:image:height" content="992">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Как сверить заявку на перевозку с накладной, разрешить расхождение и передать данные в CRM без дублей. Интерактивный пример Тимура Петунина.">
+<title>Логист · Сверка заявок · Тимур Петунин</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23142bff' rx='8'/%3E%3Cpath fill='none' stroke='white' stroke-width='2.5' d='m6 16 6 6 14-14'/%3E%3C/svg%3E">
+<!-- @@LICENSE@@ -->
+<style>@@CSS@@</style>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="https://petunin.pro/" aria-label="Тимур Петунин · Портфолио" target="_blank" rel="noopener noreferrer"><strong>Тимур Петунин</strong></a><span>Автоматизация</span></div>
+  <div class="actions">
+    <button id="about" type="button" aria-label="Учебные данные. О демо"><span>Учебные данные</span><span>О демо</span></button>
+    <a class="source" href="https://github.com/timur142536-prog/logist" target="_blank" rel="noopener noreferrer" aria-label="Исходный код на GitHub" title="Исходный код на GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6.5 1.5 12 7 17.5M17 6.5 22.5 12 17 17.5M14.2 4l-4.4 16"/></svg><span>GitHub</span></a>
+    <button id="reset" class="outline" aria-label="Сбросить демо"></button>
+  </div>
+</header>
+<div id="workspace">
+  <aside id="rail" aria-label="Входящие заявки">
+    <div class="railTitle"><h2>Заявки <span id="qty"></span></h2></div>
+    <nav id="rows" aria-label="Заявки на перевозку"></nav>
+    <div id="more"></div>
+    <div class="foot"><button id="csv" type="button"></button></div>
+  </aside>
+  <main id="detail" aria-label="Детали заявки" tabindex="-1">
+    <button id="back" class="mobile"></button>
+    <div id="sheetTitle"></div>
+    <div id="tabs" role="tablist" aria-label="Информация о заявке"></div>
+    <div id="panel" role="tabpanel"></div>
+  </main>
+</div>
+<dialog id="modal" aria-labelledby="modalHeading"><div id="modalInner"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Для интерактивной сверки включите JavaScript в браузере.</noscript>
+<script id="data" type="application/json">@@SEED@@</script>
+<script id="extra" type="application/json">@@EXTRA@@</script>
+<script id="rules" type="application/json">@@RULES@@</script>
+<script>@@JS@@</script>
+</body>
+</html>

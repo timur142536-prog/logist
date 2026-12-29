@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="624" viewBox="0 0 1600 624" role="img" aria-labelledby="title description"><title id="title">Сверка заявки на перевозку</title><desc id="description">Если документы не совпадают, диспетчер подтверждает данные. При потере ответа CRM запись проверяется по прежнему ID.</desc><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L6,3 L0,6 Z" fill="#627085"/></marker></defs><rect width="100%" height="100%" fill="white"/><g font-family="Inter,Arial,sans-serif" fill="#101d32"><text x="54" y="52" font-weight="700" font-size="29">Сверка заявки на перевозку</text><text x="1546" y="49" font-size="16" text-anchor="end" fill="#1544cc">Логист  /  BPMN 2.0</text><path d="M54 77H1546" stroke="#d4ddeb"/><g transform="translate(0 90)" text-anchor="middle" font-size="16">
+<circle cx="68" cy="225" r="17" stroke="#173ac1" stroke-width="2" fill="white"/>
+<text x="68" y="269">Заявка</text>
+<rect x="130" y="184" width="147" height="82" rx="12" stroke="#6c88ca" stroke-width="1.7" fill="#f5f8ff"/>
+<text x="203" y="203" font-size="12" font-weight="bold" fill="#1747c7">СЕРВИС</text>
+<text x="203" y="229">Проверить</text>
+<text x="203" y="248">ID события</text>
+<path d="M349 200l25 25 -25 25 -25 -25Z" fill="#f3f6fe" stroke="#1544cc" stroke-width="2"/><path d="M341 217l16 16 M341 233l16 -16" stroke="#1544cc" stroke-width="3"/>
+<text x="349" y="275">Уже получали?</text>
+<circle cx="349" cy="65" r="17" stroke="#173ac1" stroke-width="4" fill="white"/>
+<text x="349" y="31">Вернуть прежнюю запись</text>
+<rect x="438" y="184" width="158" height="82" rx="12" stroke="#6c88ca" stroke-width="1.7" fill="#f5f8ff"/>
+<text x="517" y="203" font-size="12" font-weight="bold" fill="#1747c7">СЕРВИС</text>
+<text x="517" y="229">Сверить письмо</text>
+<text x="517" y="248">с накладной</text>
+<path d="M693 200l25 25 -25 25 -25 -25Z" fill="#f3f6fe" stroke="#1544cc" stroke-width="2"/><path d="M685 217l16 16 M685 233l16 -16" stroke="#1544cc" stroke-width="3"/>
+<text x="693" y="182">Есть расхождения?</text>
+<rect x="724" y="333" width="184" height="88" rx="12" stroke="#cb8e30" stroke-width="1.7" fill="#fff8e6"/>
+<text x="816" y="352" font-size="12" font-weight="bold" fill="#895615">ДИСПЕТЧЕР</text>
+<text x="816" y="381">Уточнить данные</text>
+<text x="816" y="400">у клиента</text>
+<path d="M949 200l25 25 -25 25 -25 -25Z" fill="#f3f6fe" stroke="#1544cc" stroke-width="2"/><path d="M941 217l16 16 M941 233l16 -16" stroke="#1544cc" stroke-width="3"/>
+<text x="949" y="182"></text>
+<rect x="1026" y="184" width="179" height="82" rx="12" stroke="#6c88ca" stroke-width="1.7" fill="#f5f8ff"/>
+<text x="1115" y="203" font-size="12" font-weight="bold" fill="#1747c7">СЕРВИС</text>
+<text x="1115" y="229">Сохранить выбор</text>
+<text x="1115" y="248">и передать в CRM</text>
+<path d="M1297 200l25 25 -25 25 -25 -25Z" fill="#f3f6fe" stroke="#1544cc" stroke-width="2"/><path d="M1289 217l16 16 M1289 233l16 -16" stroke="#1544cc" stroke-width="3"/>
+<text x="1297" y="182">Ответ получен?</text>
+<rect x="1202" y="333" width="190" height="88" rx="12" stroke="#cb8e30" stroke-width="1.7" fill="#fff8e6"/>
+<text x="1297" y="352" font-size="12" font-weight="bold" fill="#895615">ДИСПЕТЧЕР</text>
+<text x="1297" y="381">Повторить отправку</text>
+<text x="1297" y="400">с тем же ID</text>
+<circle cx="1461" cy="225" r="17" stroke="#173ac1" stroke-width="4" fill="white"/>
+<text x="1461" y="269">Запись подтверждена</text>
+<polyline marker-end="url(#arrow)" points="86,225 130,225" stroke="#627085" stroke-width="2" fill="none"/>
+<polyline marker-end="url(#arrow)" points="277,225 324,225" stroke="#627085" stroke-width="2" fill="none"/>
+<polyline marker-end="url(#arrow)" points="349,200 349,83" stroke="#627085" stroke-width="2" fill="none"/>
+<text x="371" y="164" fill="#536782">Да</text>
+<polyline marker-end="url(#arrow)" points="374,225 438,225" stroke="#627085" stroke-width="2" fill="none"/>
+<text x="403" y="214" fill="#536782">Нет</text>
+<polyline marker-end="url(#arrow)" points="596,225 668,225" stroke="#627085" stroke-width="2" fill="none"/>
+<polyline marker-end="url(#arrow)" points="693,250 693,377 724,377" stroke="#627085" stroke-width="2" fill="none"/>
+<text x="671" y="306" fill="#536782">Да</text>
+<polyline marker-end="url(#arrow)" points="718,225 924,225" stroke="#627085" stroke-width="2" fill="none"/>
+<text x="811" y="213" fill="#536782">Нет</text>
+<polyline marker-end="url(#arrow)" points="908,377 949,377 949,250" stroke="#627085" stroke-width="2" fill="none"/>
+<polyline marker-end="url(#arrow)" points="974,225 1026,225" stroke="#627085" stroke-width="2" fill="none"/>
+<polyline marker-end="url(#arrow)" points="1205,225 1272,225" stroke="#627085" stroke-width="2" fill="none"/>
+<polyline marker-end="url(#arrow)" points="1322,225 1443,225" stroke="#627085" stroke-width="2" fill="none"/>
+<text x="1380" y="214" fill="#536782">Да</text>
+<polyline marker-end="url(#arrow)" points="1297,250 1297,333" stroke="#627085" stroke-width="2" fill="none"/>
+<text x="1321" y="298" fill="#536782">Нет</text>
+<polyline marker-end="url(#arrow)" points="1202,377 1115,377 1115,266" stroke="#627085" stroke-width="2" fill="none"/>
+</g><path d="M54 544H1546" stroke="#d4ddeb"/><text x="54" y="583" fill="#52647E" font-size="17">Входные данные прошли проверку формата. При потере ответа CRM сервис проверяет запись по исходному идентификатору.</text></g></svg>
